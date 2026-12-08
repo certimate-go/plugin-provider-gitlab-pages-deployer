@@ -1,0 +1,9 @@
+{
+  "plugin.gitlab-pages.displayName": "GitLab Pages",
+  "plugin.gitlab-pages.description": "Update the TLS certificate for an existing GitLab Pages custom domain.",
+  "plugin.gitlab-pages.access.serverUrl": "Server URL",
+  "plugin.gitlab-pages.access.apiToken": "API token",
+  "plugin.gitlab-pages.deploy.projectId": "Project ID or full path",
+  "plugin.gitlab-pages.deploy.domain": "Custom domain",
+  "plugin.gitlab-pages.access.allowInsecureConnections": "Skip TLS verification"
+}

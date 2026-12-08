@@ -1,0 +1,9 @@
+{
+  "plugin.gitlab-pages.displayName": "GitLab Pages",
+  "plugin.gitlab-pages.description": "更新 GitLab Pages 已有自定义域名的 TLS 证书。",
+  "plugin.gitlab-pages.access.serverUrl": "服务地址",
+  "plugin.gitlab-pages.access.apiToken": "API 令牌",
+  "plugin.gitlab-pages.deploy.projectId": "项目 ID 或完整路径",
+  "plugin.gitlab-pages.deploy.domain": "自定义域名",
+  "plugin.gitlab-pages.access.allowInsecureConnections": "跳过 TLS 证书校验"
+}
