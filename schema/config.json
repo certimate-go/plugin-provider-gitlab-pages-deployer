@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "gitlab-pages",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "projectId",
+        "valueType": "text",
+        "labelKey": "plugin.gitlab-pages.deploy.projectId",
+        "required": true
+      },
+      {
+        "name": "domain",
+        "valueType": "text",
+        "labelKey": "plugin.gitlab-pages.deploy.domain",
+        "required": true
+      }
+    ]
+  }
+}

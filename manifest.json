@@ -1,0 +1,16 @@
+{
+  "provider_type": "gitlab-pages",
+  "access_provider_type": "gitlab-pages",
+  "binary": "gitlab-pages.exe",
+  "capability": "deploy",
+  "category": "website",
+  "display_name_key": "plugin.gitlab-pages.displayName",
+  "description": "Update the TLS certificate for an existing GitLab Pages custom domain.",
+  "icon": "gitlab.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}
